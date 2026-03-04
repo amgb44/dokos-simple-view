@@ -4,6 +4,14 @@ app_publisher = "Filature Longo Mai"
 app_description = "Simpler view for the accounting module, including customized formular"
 app_email = "amgb@riseup.net"
 app_license = "mit"
+
+fixtures = [
+    {"dt": "Custom Field"},
+    {"dt": "Property Setter"},
+    {"dt": "Report"},
+    {"dt": "Workflow"},
+    {"dt": "DocType"}
+    ]
 # required_apps = []
 
 # Includes in <head>
